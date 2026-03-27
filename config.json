@@ -1,0 +1,29 @@
+{
+  "providers": {
+    "kilogateway": {
+      "enabled": true,
+      "api_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbnYiOiJwcm9kdWN0aW9uIiwia2lsb1VzZXJJZCI6IjYxNTEwZGRhLWYyM2UtNDgyZi1hMTAxLWU5OWRjMDcwNDJmNCIsImFwaVRva2VuUGVwcGVyIjpudWxsLCJ2ZXJzaW9uIjozLCJpYXQiOjE3NzQzNDcwNTEsImV4cCI6MTkzMjAyNzA1MX0.uU2jPf5EXObSFxJPk4yjYeA1-lvcUztFBtd16cC-lR4",
+      "api_base": "https://api.kilocode.io/v1",
+      "model": "kilocode/kilo/auto"
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "bot_token": "8734546002:AAENDz2zV8ZVVyyPCYMKAyPx4oK-FGLLIh0"
+    }
+  },
+  "settings": {
+    "name": "PicoClaw",
+    "identity": "Your personal AI assistant, like JARVIS for Bhavya",
+    "memory_path": "/root/.openclaw/workspace/picoclaw/memory",
+    "workspace": "/root/.openclaw/workspace/picoclaw/workspace"
+  },
+  "cron": {
+    "enabled": true
+  },
+  "skills": {
+    "enabled": true,
+    "path": "/root/.openclaw/workspace/picoclaw/skills"
+  }
+}
